@@ -1,0 +1,26 @@
+{
+  "title": "Classification of uniform easy quantum groups",
+  "description": "<p>Preprint (36 pages, PDF and LaTeX source).</p><p>We classify the easy quantum groups S<sub>N</sub> ⊂ G<sub>N</sub> ⊂ U<sub>N</sub><sup>+</sup> for which fixing the last coordinate gives the same family in one dimension less. In terms of partitions, this means that we can erase any whole block.</p><p>The classification reduces to liberations of reflection groups. We prove a lifting theorem at finite order and describe the parameters at prime order by normal subgroups and sets of words. At infinite order we construct continuum many distinct families with identical reductions at every finite order.</p><p>We characterize uniformity by sections of orbits in the reflection case and by inequalities for the joint moments of truncated characters in general. The limiting increments on disjoint sets are freely independent precisely in the uniform free case.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "GPT 6.3"
+    }
+  ],
+  "keywords": [
+    "easy quantum groups",
+    "uniformity",
+    "reflection groups",
+    "two-colored partitions",
+    "liberation",
+    "noncommutative geometry",
+    "truncated characters",
+    "free probability"
+  ]
+}
